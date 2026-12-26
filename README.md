@@ -5,7 +5,7 @@
 Trabalho com **gestão de energia no mercado livre** e estudo **Engenharia Elétrica na UFRN** (formatura prevista para julho/2027). Gosto de transformar dados abertos do setor elétrico em estudos e ferramentas.
 
 - ⚡ **Mercado livre de energia:** CCEE, PLD, contratação e migração para o ACL
-- 📊 **Dados e automação:** Python, SQL, Power BI e TypeScript
+- 📊 **Dados e automação:** Python, SQL e Power BI
 - 🎓 **TCC:** machine learning para diagnosticar falhas em geradores eólicos
 - 📍 Natal, RN · [LinkedIn](https://www.linkedin.com/in/fernandojos)
 
@@ -24,7 +24,7 @@ Processamento de sinais e machine learning para classificar a severidade do curt
 ### ✉️ Plataforma de envio inteligente de documentos
 Automatiza a extração, o envio e o acompanhamento de documentos para clientes, escolhendo o melhor canal de entrega e mostrando o progresso em tempo real. Projeto de trabalho, privado.
 
-`Python` `FastAPI` `React` `TypeScript`
+`Python` `FastAPI`
 
 ## 🧰 Tecnologias
 
@@ -35,7 +35,6 @@ Automatiza a extração, o envio e o acompanhamento de documentos para clientes,
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
