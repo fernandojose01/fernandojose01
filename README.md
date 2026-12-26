@@ -16,15 +16,15 @@ Estudo do simulador aberto de curtailment do ONS sobre o caso PEN-2026 (maio/202
 
 **[▶ Abrir a interface](https://fernandojose01.github.io/curtailment-ons/)** · `Python` `HTML` `ONS` `Dados abertos`
 
-### 📈 [PLD projetado x realizado](https://github.com/fernandojose01/pld-projetado-x-realizado)
-Compara as projeções de PLD publicadas pela CCEE com o PLD realizado, por horizonte e submercado, e analisa o que explica os erros.
-
-`Python` `CCEE` `PLD`
-
 ### 🌬️ Diagnóstico de falhas em geradores eólicos (TCC, em andamento)
 Processamento de sinais e machine learning para classificar a severidade do curto entre espiras em geradores de indução (SCIG).
 
 `Python` `scikit-learn` `DSP`
+
+### ✉️ Plataforma de envio inteligente de documentos
+Automatiza a extração, o envio e o acompanhamento de documentos para clientes, escolhendo o melhor canal de entrega e mostrando o progresso em tempo real. Projeto de trabalho, privado.
+
+`Python` `FastAPI` `React` `TypeScript`
 
 ## 🧰 Tecnologias
 
